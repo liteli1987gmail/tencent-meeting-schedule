@@ -1,0 +1,13 @@
+.DS_Store
+
+# Runtime captures and OCR output can include meeting or account information.
+output/
+steps/
+ocr-compact/output/
+*.png
+*.json
+
+# Local backups and Swift build output.
+*.bak-*
+.build/
+DerivedData/
