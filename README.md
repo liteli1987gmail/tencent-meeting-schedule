@@ -92,4 +92,5 @@ swift ocr-compact/iphone_mirror.swift pickcol <column_rx> <selected_ry> <steps> 
 - [Apple: Allow accessibility apps to access your Mac](https://support.apple.com/en-ca/guide/mac-help/mh43185/mac)
 
 ## changelog
+2026-05-25 使用新版codex attach 腾讯会议app,完成一个会议预定。
 2026-05-24 截图 -> Vision OCR -> compact 节点 -> 操作 -> 复核的闭环 解决ios的腾讯会议时间选择器的ios滚动问题。
